@@ -1,0 +1,419 @@
+{
+  "name": "Saudi Arabia",
+  "slug": "saudi-arabia",
+  "iso2": "SA",
+  "accent": "#006C35",
+  "capital": "Riyadh",
+  "officialName": "Kingdom of Saudi Arabia",
+  "tagline": "Riyadh desks for the Council of Ministers and Absher",
+  "population": "About 33 million",
+  "departmentsOnline": 6,
+  "languages": [
+    "Arabic"
+  ],
+  "heroVariant": "classic",
+  "valueProps": [
+    "Names King Salman and Crown Prince Mohammed bin Salman as Prime Minister",
+    "Uses the Health, Education, Interior and Municipalities ministries by their real names",
+    "Routes by region and governorate, from Riyadh and Jeddah to Dammam and Abha"
+  ],
+  "priorityServices": [
+    "health",
+    "education",
+    "finance",
+    "interior",
+    "municipalities",
+    "hrsd"
+  ],
+  "nationalFocus": "Absher requests into the Council of Ministers' sector ministries, routed by region and governorate.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Governorate",
+      "District"
+    ],
+    "regions": [
+      {
+        "name": "Riyadh",
+        "districts": [
+          {
+            "name": "Riyadh",
+            "areas": [
+              "Al Olaya",
+              "Al Malaz"
+            ]
+          },
+          {
+            "name": "Diriyah",
+            "areas": [
+              "Diriyah",
+              "Al Bujairi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Makkah",
+        "districts": [
+          {
+            "name": "Jeddah",
+            "areas": [
+              "Al Balad",
+              "Al Hamra"
+            ]
+          },
+          {
+            "name": "Makkah",
+            "areas": [
+              "Ajyad",
+              "Aziziyah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ash Sharqiyah",
+        "districts": [
+          {
+            "name": "Dammam",
+            "areas": [
+              "Al Faisaliyah",
+              "Al Adamah"
+            ]
+          },
+          {
+            "name": "Al Khobar",
+            "areas": [
+              "Al Khobar",
+              "Al Thuqbah"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Asir",
+        "districts": [
+          {
+            "name": "Abha",
+            "areas": [
+              "Abha",
+              "Al Soudah"
+            ]
+          },
+          {
+            "name": "Khamis Mushait",
+            "areas": [
+              "Khamis Mushait",
+              "Al Rasras"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Absolute monarchy. The King is head of state. The Crown Prince is Prime Minister and chairs the Council of Ministers.",
+  "executive": "King Salman bin Abdulaziz is head of state. Crown Prince Mohammed bin Salman is Prime Minister and has chaired the Council of Ministers since 27 September 2022. Checked 2 December 2026.",
+  "repoDescription": "Saudi Arabia citizen desk for the Council of Ministers chaired by Crown Prince Mohammed bin Salman, including the Ministry of Health, Absher, and the Ministry of Municipalities and Housing.",
+  "sources": [
+    "https://www.my.gov.sa/",
+    "https://en.wikipedia.org/wiki/Council_of_Ministers_of_Saudi_Arabia"
+  ],
+  "ministries": [
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "icon": "HeartPulse",
+      "description": "The Ministry of Health runs primary-health centres, government hospitals and the Sehhaty and insurance arrangements residents show there.",
+      "services": [
+        {
+          "name": "Primary-centre file",
+          "description": "Open a file at the primary-health centre for your district."
+        },
+        {
+          "name": "Hospital referral",
+          "description": "Ask the centre for a referral into a government hospital."
+        },
+        {
+          "name": "Immunisation record",
+          "description": "Ask the centre for the immunisation record."
+        }
+      ],
+      "commonIssues": [
+        "File still held in another governorate",
+        "Referral has no centre number",
+        "Dose given abroad is missing"
+      ],
+      "documentTips": [
+        "Bring the national identity or iqama.",
+        "The hospital looks for that number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Open a primary-health file",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "Al Olaya and Al Balad are different centres."
+            },
+            {
+              "title": "Keep the referral",
+              "body": "An unsigned slip is not an appointment."
+            },
+            {
+              "title": "Bring the identity",
+              "body": "A verbal list is not written on without it."
+            }
+          ]
+        }
+      ],
+      "role": "health"
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "icon": "GraduationCap",
+      "description": "The Ministry of Education runs public schools and the certificate records used for study and work.",
+      "services": [
+        {
+          "name": "Public-school place",
+          "description": "Apply for a place in a public school through the education office for your governorate."
+        },
+        {
+          "name": "Certificate attestation",
+          "description": "Ask the ministry to attest a school certificate."
+        },
+        {
+          "name": "Transfer between regions",
+          "description": "Move a pupil when the family changes region."
+        }
+      ],
+      "commonIssues": [
+        "School says the district is outside its map",
+        "Certificate name differs from the national identity",
+        "Transfer refused because the old school has not released the file"
+      ],
+      "documentTips": [
+        "The family identity documents are required.",
+        "Quote the school and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for a public-school place",
+          "steps": [
+            {
+              "title": "Name the district",
+              "body": "Jeddah and Abha do not share one roll."
+            },
+            {
+              "title": "Match the identity",
+              "body": "Two spellings cause the attestation to be returned."
+            },
+            {
+              "title": "Get the release",
+              "body": "The new region will not open a file without it."
+            }
+          ]
+        }
+      ],
+      "role": "education"
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance",
+      "icon": "Banknote",
+      "description": "The Ministry of Finance steers the budget and the Zakat, Tax and Customs Authority papers businesses are asked to hold.",
+      "services": [
+        {
+          "name": "Tax-number update",
+          "description": "Update a tax number when a business changes governorate."
+        },
+        {
+          "name": "Zakat-certificate request",
+          "description": "Request a zakat certificate a contract office has asked for."
+        },
+        {
+          "name": "Customs-question",
+          "description": "Ask which customs paper a small import needs."
+        }
+      ],
+      "commonIssues": [
+        "Number still shows the old district",
+        "Certificate older than the office allows",
+        "Question sent without the invoice"
+      ],
+      "documentTips": [
+        "Bring the commercial registration and the identity.",
+        "Quote the tax number and the year."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Update a tax registration",
+          "steps": [
+            {
+              "title": "Change the district",
+              "body": "Invoices that use the old address are queried."
+            },
+            {
+              "title": "Quote the tax number",
+              "body": "A trade name can match more than one file."
+            },
+            {
+              "title": "Name the port",
+              "body": "Jeddah and Dammam are not the same declaration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of Interior",
+      "icon": "Shield",
+      "description": "The Ministry of Interior issues the national identity and iqama and runs the Absher services that sit on those records.",
+      "services": [
+        {
+          "name": "National-identity renewal",
+          "description": "Renew a national identity through Absher or the civil-affairs office."
+        },
+        {
+          "name": "Iqama enquiry",
+          "description": "Ask about an iqama already lodged for a sponsored resident."
+        },
+        {
+          "name": "Absher service fault",
+          "description": "Report an Absher service that will not accept a national identity."
+        }
+      ],
+      "commonIssues": [
+        "Renewal blocked by an old address",
+        "File number not recognised",
+        "Report has no reference"
+      ],
+      "documentTips": [
+        "Update the address in the national record first if the service says so.",
+        "Quote the iqama number and the passport number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Renew a national identity",
+          "steps": [
+            {
+              "title": "Check the address",
+              "body": "The identity follows that record."
+            },
+            {
+              "title": "Use both numbers",
+              "body": "A name search is not reliable."
+            },
+            {
+              "title": "Quote the error",
+              "body": "A general complaint with no service name is closed."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "municipalities",
+      "name": "Ministry of Municipalities and Housing",
+      "icon": "Home",
+      "description": "The ministry for municipalities, housing and the planning papers that start at the amanah.",
+      "services": [
+        {
+          "name": "Planning-file status",
+          "description": "Ask the amanah about a planning file for a plot."
+        },
+        {
+          "name": "Housing-support status",
+          "description": "Ask about a housing-support file already lodged."
+        },
+        {
+          "name": "Municipal-service complaint",
+          "description": "Report a municipal service failure in a district."
+        }
+      ],
+      "commonIssues": [
+        "Status request missing the plot number",
+        "Status request missing the file number",
+        "Complaint has no district"
+      ],
+      "documentTips": [
+        "Quote the plot and the district.",
+        "Quote the acknowledgement."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Check a municipal planning file",
+          "steps": [
+            {
+              "title": "Quote the plot",
+              "body": "A district nickname can match more than one site."
+            },
+            {
+              "title": "Use the acknowledgement",
+              "body": "The ministry will not search on a first name alone."
+            },
+            {
+              "title": "Name the district",
+              "body": "A region name will not dispatch a crew."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "hrsd",
+      "name": "Ministry of Human Resources and Social Development",
+      "icon": "HandHeart",
+      "description": "The ministry for labour, social-development assistance and the social-security files that are not the health card.",
+      "services": [
+        {
+          "name": "Social-security application",
+          "description": "Apply for social security through the ministry for your region."
+        },
+        {
+          "name": "Labour-contract question",
+          "description": "Ask how a labour contract is checked against the ministry's record."
+        },
+        {
+          "name": "Payment complaint",
+          "description": "Report a missed social-security payment."
+        }
+      ],
+      "commonIssues": [
+        "Application missing the family identity numbers",
+        "Contract name differs from the identity",
+        "Complaint has no identity number and no month"
+      ],
+      "documentTips": [
+        "Every person you list needs an identity document.",
+        "Quote the employer and the identity number."
+      ],
+      "guidedFlows": [
+        {
+          "title": "Apply for social security",
+          "steps": [
+            {
+              "title": "List the household",
+              "body": "The office will not guess who lives in the house."
+            },
+            {
+              "title": "Quote the employer",
+              "body": "A job title alone is not the contract."
+            },
+            {
+              "title": "Quote the month",
+              "body": "A general complaint with no month is closed."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
